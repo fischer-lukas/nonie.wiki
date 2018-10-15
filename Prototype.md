@@ -19,10 +19,9 @@
 ## Technological stack
 ### Backend
 
+
 ### Frontend
 * Bootstrap 4.1
-* NPM to load modules
-* Gulp for building process of CSS / JS
 
 ## Timetable
 ### 2018-10-15
