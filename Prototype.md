@@ -18,7 +18,8 @@
 
 ## Technological stack
 ### Backend
-
+- Databaselayer: MySQL
+- Backend: Symfony
 
 ### Frontend
 * Bootstrap 4.1
