@@ -1,4 +1,4 @@
-# Speficications for prototype
+# Specifications for prototype
 ## Scope
 * 2 different users can be registered
 * 2 different cloud services can be registered per user
