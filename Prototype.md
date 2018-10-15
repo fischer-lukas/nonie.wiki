@@ -25,5 +25,19 @@
 * Gulp for building process of CSS / JS
 
 ## Timetable
+### 2018-10-15
+* Following points are defined in documentation
+   * Scope
+   * Technological stack
+   * Timetable
+   * Acceptance criteria
+
+### 2018-10-21
+* Frontend shows welcome page
+* Backend has CRUD operations implemented and are working with database
+
+### 2018-12-24
+* Prototype is implemented and every acceptance criteria is reached
+* All points under "Scope" are executable
 
 ## Acceptance criteria
