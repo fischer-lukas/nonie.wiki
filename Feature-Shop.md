@@ -15,3 +15,7 @@ As a feature, it would be nice to change the PDF preview to an editor for differ
 - Powerpoint
 
 ## Integration of One Note
+
+## Miscellaneous
+- Encrypt files on the fly
+- Backup your NAS Files on the cloud 
