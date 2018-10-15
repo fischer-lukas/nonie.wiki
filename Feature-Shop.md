@@ -1,4 +1,3 @@
-# Feature Shops
 A hub for all ideas for this project.
 
 ***
