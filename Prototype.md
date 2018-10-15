@@ -43,3 +43,10 @@
 * All points under "Scope" are executable
 
 ## Acceptance criteria
+- [ ] Create two different users with e-mail address and password (Without Mail Check)
+- [ ] Connect google drive & Dropbox
+- [ ] Read from both clouds
+- [ ] Upload to both clouds
+- [ ] Download specific file (incl. folder?)
+- [ ] PDF Preview is Supported (By link of external services)
+- [ ] Dashboard
