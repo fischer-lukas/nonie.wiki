@@ -7,3 +7,11 @@ A hub for all ideas for this project.
 - Dropbox
 - Google Drive
 - iCloud
+
+## Previews vs Editor
+As a feature, it would be nice to change the PDF preview to an editor for different document types, for example
+- Word
+- Excel
+- Powerpoint
+
+## Integration of One Note
