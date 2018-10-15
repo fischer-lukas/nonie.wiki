@@ -22,7 +22,9 @@
 - Backend: Symfony
 
 ### Frontend
-* Bootstrap 4.1
+* Twig Templates from Symfony
+* CSS Framework Bootstrap 4.1
+* jQuery 3.3.1
 
 ## Timetable
 ### 2018-10-15
