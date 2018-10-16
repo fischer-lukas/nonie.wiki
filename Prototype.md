@@ -47,6 +47,6 @@
 - [ ] Connect google drive & Dropbox
 - [ ] Read from both clouds
 - [ ] Upload to both clouds
-- [ ] Download specific file (incl. folder?)
+- [ ] Download specific file
 - [ ] PDF Preview is Supported (By link of external services)
 - [ ] Dashboard
